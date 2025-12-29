@@ -1,0 +1,4 @@
+﻿  add.cpp
+C:\code\C++\c++\test12.28\test12.28\add.cpp(7,19): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\code\C++\c++\test12.28\test12.28\add.cpp(38,12): warning C4834: 放弃具有 [[nodiscard]] 属性的函数的返回值
+  test12.28.vcxproj -> C:\code\C++\c++\test12.28\x64\Debug\test12.28.exe
