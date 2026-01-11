@@ -1,0 +1,7 @@
+﻿  add.cpp
+C:\code\C++\c++\test.1.11\test.1.11\add.cpp(44,15): warning C4244: “参数”: 从“ll”转换到“long double”，可能丢失数据
+C:\code\C++\c++\test.1.11\test.1.11\add.cpp(44,7): warning C4244: “初始化”: 从“long double”转换到“ll”，可能丢失数据
+C:\code\C++\c++\test.1.11\test.1.11\add.cpp(46,7): warning C4244: “初始化”: 从“double”转换到“ll”，可能丢失数据
+C:\code\C++\c++\test.1.11\test.1.11\add.cpp(68,10): warning C4244: “=”: 从“ll”转换到“int”，可能丢失数据
+C:\code\C++\c++\test.1.11\test.1.11\add.cpp(71,18): warning C4244: “=”: 从“ll”转换到“int”，可能丢失数据
+  test.1.11.vcxproj -> C:\code\C++\c++\test.1.11\x64\Debug\test.1.11.exe
