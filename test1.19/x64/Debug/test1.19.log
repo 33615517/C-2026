@@ -1,0 +1,3 @@
+﻿  add.cpp
+C:\code\C++\c++\test1.19\test1.19\add.cpp(6,19): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+  test1.19.vcxproj -> C:\code\C++\c++\test1.19\x64\Debug\test1.19.exe
