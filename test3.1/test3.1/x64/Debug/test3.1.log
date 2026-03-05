@@ -1,0 +1,4 @@
+﻿  add.cpp
+C:\code\C++\c++\test3.1\test3.1\add.cpp(30,22): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\code\C++\c++\test3.1\test3.1\add.cpp(42,18): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  test3.1.vcxproj -> C:\code\C++\c++\test3.1\x64\Debug\test3.1.exe

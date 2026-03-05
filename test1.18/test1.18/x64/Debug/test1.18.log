@@ -1,0 +1,4 @@
+﻿  add.cpp
+C:\code\C++\c++\test1.18\test1.18\add.cpp(42,40): warning C4244: “参数”: 从“ll”转换到“int”，可能丢失数据
+C:\code\C++\c++\test1.18\test1.18\add.cpp(46,21): warning C4244: “参数”: 从“ll”转换到“int”，可能丢失数据
+  test1.18.vcxproj -> C:\code\C++\c++\test1.18\x64\Debug\test1.18.exe

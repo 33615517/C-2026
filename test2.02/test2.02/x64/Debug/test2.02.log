@@ -1,0 +1,5 @@
+﻿  add.cpp
+C:\code\C++\c++\test2.02\test2.02\add.cpp(6,19): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\code\C++\c++\test2.02\test2.02\add.cpp(17,18): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\code\C++\c++\test2.02\test2.02\add.cpp(17,35): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  test2.02.vcxproj -> C:\code\C++\c++\test2.02\x64\Debug\test2.02.exe

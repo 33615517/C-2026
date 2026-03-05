@@ -1,0 +1,57 @@
+﻿  add.cpp
+C:\code\C++\c++\test2.5\test2.5\add.cpp(8,9): error C7568: 假定的函数模板“pair”后面缺少参数列表
+C:\code\C++\c++\test2.5\test2.5\add.cpp(8,9): error C2062: 意外的类型“<error type>” 
+C:\code\C++\c++\test2.5\test2.5\add.cpp(12,8): error C2065: “PII”: 未声明的标识符
+C:\code\C++\c++\test2.5\test2.5\add.cpp(12,1): error C2923: "std::vector": "PII" 不是参数 "_Ty" 的有效 模板 类型参数
+      C:\code\C++\c++\test2.5\test2.5\add.cpp(12,8):
+      参见“PII”的声明
+  
+C:\code\C++\c++\test2.5\test2.5\add.cpp(12,1): error C2976: “std::vector'”: 模板 参数太少
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(442,7):
+      参见“std::vector”的声明
+  
+C:\code\C++\c++\test2.5\test2.5\add.cpp(12,12): error C2955: “std::vector”: 使用 类 模板 需要 模板 参数列表
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(442,7):
+      参见“std::vector”的声明
+  
+C:\code\C++\c++\test2.5\test2.5\add.cpp(12,12): error C2148: 数组的总大小不得超过 0x7fffffff 字节
+C:\code\C++\c++\test2.5\test2.5\add.cpp(25,18): error C2663: “std::vector<_Ty,_Alloc>::push_back”: 没有重载函数具有对 “this” 指针的有效转换
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(936,23):
+      可能是“void std::vector<_Ty,_Alloc>::push_back(_Ty &&)”
+          C:\code\C++\c++\test2.5\test2.5\add.cpp(25,18):
+          “void std::vector<_Ty,_Alloc>::push_back(_Ty &&)”: 不能将“this”指针从“std::vector”转换为“std::vector<_Ty,_Alloc> &”
+              C:\code\C++\c++\test2.5\test2.5\add.cpp(25,16):
+              原因如下: 无法从“std::vector”转换为“std::vector<_Ty,_Alloc>”
+              C:\code\C++\c++\test2.5\test2.5\add.cpp(25,16):
+              转换要求第二个用户定义的转换运算符或构造函数
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(932,23):
+      或    “void std::vector<_Ty,_Alloc>::push_back(const _Ty &)”
+          C:\code\C++\c++\test2.5\test2.5\add.cpp(25,18):
+          “void std::vector<_Ty,_Alloc>::push_back(const _Ty &)”: 不能将“this”指针从“std::vector”转换为“std::vector<_Ty,_Alloc> &”
+              C:\code\C++\c++\test2.5\test2.5\add.cpp(25,16):
+              原因如下: 无法从“std::vector”转换为“std::vector<_Ty,_Alloc>”
+              C:\code\C++\c++\test2.5\test2.5\add.cpp(25,16):
+              转换要求第二个用户定义的转换运算符或构造函数
+      C:\code\C++\c++\test2.5\test2.5\add.cpp(25,18):
+      尝试匹配参数列表“(initializer list)”时
+  
+C:\code\C++\c++\test2.5\test2.5\add.cpp(26,18): error C2663: “std::vector<_Ty,_Alloc>::push_back”: 没有重载函数具有对 “this” 指针的有效转换
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(936,23):
+      可能是“void std::vector<_Ty,_Alloc>::push_back(_Ty &&)”
+          C:\code\C++\c++\test2.5\test2.5\add.cpp(26,18):
+          “void std::vector<_Ty,_Alloc>::push_back(_Ty &&)”: 不能将“this”指针从“std::vector”转换为“std::vector<_Ty,_Alloc> &”
+              C:\code\C++\c++\test2.5\test2.5\add.cpp(26,16):
+              原因如下: 无法从“std::vector”转换为“std::vector<_Ty,_Alloc>”
+              C:\code\C++\c++\test2.5\test2.5\add.cpp(26,16):
+              转换要求第二个用户定义的转换运算符或构造函数
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(932,23):
+      或    “void std::vector<_Ty,_Alloc>::push_back(const _Ty &)”
+          C:\code\C++\c++\test2.5\test2.5\add.cpp(26,18):
+          “void std::vector<_Ty,_Alloc>::push_back(const _Ty &)”: 不能将“this”指针从“std::vector”转换为“std::vector<_Ty,_Alloc> &”
+              C:\code\C++\c++\test2.5\test2.5\add.cpp(26,16):
+              原因如下: 无法从“std::vector”转换为“std::vector<_Ty,_Alloc>”
+              C:\code\C++\c++\test2.5\test2.5\add.cpp(26,16):
+              转换要求第二个用户定义的转换运算符或构造函数
+      C:\code\C++\c++\test2.5\test2.5\add.cpp(26,18):
+      尝试匹配参数列表“(initializer list)”时
+  
